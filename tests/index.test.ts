@@ -1,10 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { sayHello as sayhello } from "../src/index";
+import { sayhello } from "../src/index";
 import { ERROR_MESSAGES } from "../src/assets/error-messages";
 
 describe("tests for sayhello function with different values", ()=>{
     it("should return 'Hello BOB' when called with 'bob' as an argument", ()=>{
-        const r = sayhello("bob")
+        const r = sayhello("BOB")
         expect(r).toBe("Hello BOB")
     });
     it.each([

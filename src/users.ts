@@ -7,22 +7,17 @@ type User = {
 };
 
 const checkEmail = (inputEmail: string): boolean => {
-  if (inputEmail !== "string") {
-    return false;
-  } else {
-    return true;
-  }
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(inputEmail);
 };
 
 export function createUser(input: any): User {
-  if (checkEmail(input.email)) {
-    const createdUser = {
-      avatar: input.avatar,
-      email: input.email,
-      name: input.name,
-    };
-    return createdUser;
-  } else {
+  if (!checkEmail(input.email)) {
     throw new Error(ERROR_MESSAGES.emailError);
   }
+
+  return {
+    avatar: input.avatar,
+    email: input.email,
+    name: input.name,
+  };
 }
