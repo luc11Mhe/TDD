@@ -24,7 +24,7 @@ export function createPost(input: any): Post {
     tags: [],
     createdAt: new Date().toISOString()
   };
-
+ 
   posts.push(post);
   return post;
 }
