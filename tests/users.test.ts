@@ -14,7 +14,7 @@ describe("user functions", () => {
       email: "alice@example.com",
       name: "Alice",
     });
-  });
+  }); 
 
   it("should throw an error if email is invalid", () => {
     expect(() =>
