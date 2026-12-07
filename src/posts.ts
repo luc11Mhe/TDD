@@ -26,7 +26,7 @@ export function createPost(input: any): Post {
   };
  
   posts.push(post);
-  return post;
+  return post; 
 }
 
 export function getPostbyAuthor(input: any): string[] | null {
